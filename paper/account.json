@@ -6,7 +6,7 @@
   "principal_cost_cap": 200000.0,
   "max_new_daily": 1,
   "start_session": "2026-11-23",
-  "last_processed": "2026-12-01",
+  "last_processed": "2026-12-03",
   "holdings": [],
   "trades": [
     {
@@ -791,6 +791,14 @@
     {
       "date": "2026-12-01",
       "reason": "前一交易日完整报告缺失：不虚构补买"
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "前一交易日完整报告缺失：不虚构补买"
+    },
+    {
+      "date": "2026-12-03",
+      "reason": "前一交易日完整报告缺失：不虚构补买"
     }
   ],
   "equity": [
@@ -838,6 +846,20 @@
     },
     {
       "date": "2026-12-01",
+      "cash": 202057.0651,
+      "nav": 202057.0651,
+      "holdings": 0,
+      "invested_cost": 0
+    },
+    {
+      "date": "2026-12-02",
+      "cash": 202057.0651,
+      "nav": 202057.0651,
+      "holdings": 0,
+      "invested_cost": 0
+    },
+    {
+      "date": "2026-12-03",
       "cash": 202057.0651,
       "nav": 202057.0651,
       "holdings": 0,
