@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "status": "error",
-  "generated_at": "2026-12-16T12:36:50.360936+08:00",
+  "generated_at": "2026-12-17T03:15:08.224008+08:00",
   "errors": [
-    "Missing exchange-session archives: [{\"date\": \"2026-12-16\", \"error\": \"HTTP Error 404: Not Found\"}]"
+    "Missing exchange-session archives: [{\"date\": \"2026-12-17\", \"error\": \"HTTP Error 404: Not Found\"}]"
   ],
   "modules": {}
 }
