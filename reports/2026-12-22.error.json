@@ -1,0 +1,9 @@
+{
+  "asof": "2026-12-22",
+  "status": "error",
+  "generated_at": "2026-12-22T02:33:26.925837+08:00",
+  "errors": [
+    "Missing exchange-session archives: [{\"date\": \"2026-12-22\", \"error\": \"HTTP Error 404: Not Found\"}]"
+  ],
+  "modules": {}
+}
